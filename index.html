@@ -89,19 +89,20 @@
   main{padding:44px 0 10px}
   section{margin-bottom:46px}
   h2{
+    position:relative;
     font-size:clamp(1.25rem,3.4vw,1.5rem);
-    margin:0 0 16px;
-    padding-bottom:10px;
-    border-bottom:2px solid var(--line);
+    margin:0 0 18px;
+    padding-bottom:12px;
+    border-bottom:1px solid var(--line);
     color:var(--green-deep);
   }
   h2::after{
     content:"";
-    display:block;
+    position:absolute;
+    inset-inline-start:0;
+    bottom:-2px;
     width:56px;
     height:3px;
-    margin-top:-12px;
-    margin-bottom:9px;
     background:var(--gold);
     border-radius:3px;
   }
@@ -115,6 +116,7 @@
     padding:18px 18px 16px;
   }
   .card h3{margin:0 0 6px;font-size:1.05rem;color:var(--green-deep)}
+  .grid .card:last-child:nth-child(odd){grid-column:1 / -1}
   .card p{margin:0;font-size:.96rem;line-height:1.75}
 
   .links{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
